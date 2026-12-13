@@ -1,0 +1,12 @@
+{
+  "name": "rose-bot-server",
+  "version": "1.0.0",
+  "description": "Bot server for the Rose helper bots website",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "bedrock-protocol": "^3.0.0",
+    "ws": "^8.0.0"
+  }
+}
